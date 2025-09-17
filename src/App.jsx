@@ -185,7 +185,7 @@ function App() {
         {step === 5 && (
           <>
             <p className="mb-6 text-lg font-medium">
-              El pulmón está en formol ({timer}s restantes)
+              La pieza esta siendo tratada ({timer}s restantes)
             </p>
             {timer === 0 ? (
               <button
