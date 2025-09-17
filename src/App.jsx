@@ -165,6 +165,12 @@ function App() {
             <div className="flex flex-col gap-4 items-center">
               <Mesa>
                 <img
+                  src="images/meat.png"
+                  alt="Pulmón"
+                  className="w-32 cursor-pointer hover:scale-105 transition"
+                  onClick={() => setStep(5)}
+                />
+                <img
                   src="images/piece.png"
                   alt="Pulmón"
                   className="w-32 cursor-pointer hover:scale-105 transition"
